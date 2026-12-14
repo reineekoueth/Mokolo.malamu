@@ -1,0 +1,31 @@
+
+stages:
+  - validation
+  - securite
+  - deploiement
+
+variables:
+  GIT_DEPTH: "0"
+
+# 1. Vérification des fichiers
+verification_site:
+  stage: validation
+  image: node:22
+  script:
+    - echo "Verification de Mokolo malamu..."
+
+    - test -f index.html
+    - test -f css/style.css
+    - test -f js/script.js
+
+    - node --check js/script.js
+
+    - echo "Structure du site verifiee !"
+
+# 2. Analyse de sécurité du code
+include:
+  - template: Jobs/SAST.gitlab-ci.yml
+  - template: Jobs/Secret-Detection.gitlab-ci.yml
+
+# Les scanners sont exécutés avant le déploiement.
+# Le déploiement sera ajouté dans une prochaine étape.
