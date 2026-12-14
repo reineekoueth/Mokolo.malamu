@@ -1,0 +1,190 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #10145e;
+  background: #f7f8ff;
+}
+
+header {
+  background: white;
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #6412c9;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #0876ed;
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: #10145e;
+  font-weight: bold;
+}
+
+.hero {
+  min-height: 430px;
+  padding: 80px 6%;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, #e8e4ff, #dceeff);
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 5vw, 52px);
+  line-height: 1.2;
+}
+
+.hero h1 span {
+  display: block;
+  color: #7916d5;
+}
+
+.hero p {
+  margin: 20px 0;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.btn, button {
+  display: inline-block;
+  background: linear-gradient(90deg, #8515d9, #0879ee);
+  color: white;
+  border: none;
+  padding: 14px 24px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.advantages {
+  margin: 25px 4%;
+  padding: 25px;
+  background: white;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+  box-shadow: 0 5px 20px #0001;
+}
+
+.activities, .about, .registration {
+  padding: 55px 5%;
+  text-align: center;
+}
+
+h2 {
+  color: #7516d1;
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit, minmax(240px, 1fr)
+  );
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px #0001;
+  text-align: left;
+}
+
+.card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card h3 {
+  margin-bottom: 12px;
+}
+
+.card p {
+  margin: 10px 0;
+}
+
+.card button {
+  margin-top: 10px;
+}
+
+.about p {
+  max-width: 750px;
+  margin: auto;
+  line-height: 1.8;
+}
+
+.registration form {
+  max-width: 500px;
+  margin: auto;
+  display: grid;
+  gap: 15px;
+}
+
+input, select {
+  padding: 15px;
+  border: 1px solid #d5d6ef;
+  border-radius: 10px;
+  font-size: 16px;
+  width: 100%;
+}
+
+footer {
+  padding: 40px 20px;
+  text-align: center;
+  background: linear-gradient(90deg, #7113cf, #075be0);
+  color: white;
+  line-height: 2;
+}
+
+@media(max-width: 700px) {
+  header {
+    justify-content: center;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  .hero {
+    padding: 60px 6%;
+  }
+}

@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MOKOLO MALUMA </title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a class="logo" href="index.html">
+    💜 MOKOLO MALAMU <span>Congo</span>
+  </a>
+
+  <nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#activites">Activités</a>
+    <a href="#apropos">À propos</a>
+    <a href="#inscription">Inscription</a>
+    <a href="#boutique">Inscription</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="accueil">
+  <div class="hero-content">
+    <h1>
+      Des journées d'activités
+      pour les enfants et les parents
+      <span>à Pointe-Noire !</span>
+    </h1>
+    <p>Bouger ensemble, grandir ensemble !</p>
+    <a href="#activites" class="btn">
+      Découvrir les activités →
+    </a>
+  </div>
+</section>
+
+<section class="advantages">
+  <div>📅 Activités variées</div>
+  <div>👨‍👩‍👧 Pour toute la famille</div>
+  <div>📍 </div>
+  <div>💙 Des moments inoubliable à de partager en famille </div>
+</section>
+
+<section class="activities" id="activites">
+  <h2>Nos prochaines activités</h2>
+
+  <div class="cards">
+
+    <article class="card">
+      <img src="images/football.jpg" alt="Football">
+      <div class="card-content">
+        <h3>Tournoi de football</h3>
+        <p>📍 Pointe-Noire</p>
+        <p>🕗 08h - 14h</p>
+        <p>Activité sportive pour enfants.</p>
+        <button onclick="inscrire('Tournoi de football')">
+          S'inscrire
+        </button>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="images/atelier.jpg" alt="Atelier créatif">
+      <div class="card-content">
+        <h3>Atelier créatif</h3>
+        <p>📍 Pointe-Noire</p>
+        <p>🕘 09h - 12h</p>
+        <p>Peinture, dessin et bricolage.</p>
+        <button onclick="inscrire('Atelier créatif')">
+          S'inscrire
+        </button>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="images/pique-nique.jpg" alt="Pique-nique">
+      <div class="card-content">
+        <h3>Pique-nique familial</h3>
+        <p>📍 Pointe-Noire</p>
+        <p>🕘 09h - 17h</p>
+        <p>Une journée de détente en famille.</p>
+        <button onclick="inscrire('Pique-nique familial')">
+          S'inscrire
+        </button>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section class="about" id="apropos">
+  <h2>Qui sommes-nous ?</h2>
+  <p>
+    Famille Active Congo est une initiative qui organise
+    des journées ludiques, éducatives et sportives
+    pour les enfants et leurs parents à Pointe-Noire.
+    Notre objectif est de favoriser le partage,
+    l'épanouissement et la convivialité.
+  </p>
+</section>
+
+<section class="registration" id="inscription">
+  <h2>Réserver une activité</h2>
+
+  <form id="formInscription">
+    <input name="parent" placeholder="Nom du parent" required>
+    <input name="telephone" type="tel"
+      placeholder="Téléphone" required>
+    <input name="email" type="email"
+      placeholder="Adresse e-mail">
+    <input name="enfant" placeholder="Nom de l'enfant" required>
+
+    <select name="activite" id="activite" required>
+      <option value="">Choisir une activité</option>
+      <option>Tournoi de football</option>
+      <option>Atelier créatif</option>
+      <option>Pique-nique familial</option>
+    </select>
+
+    <button type="submit">Envoyer ma réservation</button>
+  </form>
+  <p id="message"></p>
+</section>
+
+<footer id="contact">
+  <h2>Famille Active Congo 💜</h2>
+  <p>Pointe-Noire, République du Congo</p>
+  <p>Ensemble pour une enfance épanouie !</p>
+  <p>Contact : à compléter</p>
+  <small>© 2026 Famille Active Congo</small>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
